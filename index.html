@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Arcade Zone</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🎮 Arcade Zone</h1>
+    <nav>
+      <a href="#jogos">Jogos</a>
+      <a href="#placar">Placar</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="jogo">
+      <h4>Escolhe um jogo</h4>
+      <img src="imagens/banner.png">
+
+      <!-- JOGO 1: Adivinha o número -->
+      <div class="card" id="game-guess">
+        <h2>Adivinha o número (1-100)</h2>
+        <p>Tenta descobrir o número secreto.</p>
+        <input type="text" id="guess-input">
+        <button class="btn" onclick="checkGuess()">Tentar</button>
+        <button class="btn" onclick="resetGam()">Novo jogo</button>
+        <p id="guess-msg"></p>
+        <p>Tentativas: <span id="attempts">0</span></p>
+      </div>
+
+      <!-- JOGO 2: Jogo do galo -->
+      <div class="card" id="game-ttt">
+        <h2>Jogo do Galo</h2>
+        <div class="board" id="board">
+          <div class="cell"></div>
+          <div class="cell"></div>
+          <div class="cell"></div>
+          <div class="cell"></div>
+          <div class="cell"></div>
+          <div class="cell"></div>
+          <div class="cell"></div>
+          <div class="cell"></div>
+          <div class="cell"></div>
+        </div>
+        <button class="btn" onclick="resetBoard()">Reiniciar</button>
+      </div>
+
+      <!-- JOGO 3: Clicker -->
+      <div class="card" id="game-clicker">
+        <h2>Clicker de 10 segundos</h2>
+        <p>Tempo: <span id="time">10</span>s</p>
+        <p>Pontos: <span id="score">0</span></p>
+        <p>Melhor: <span id="best-score">0</span></p>
+        <button class="btn" id="click-btn">Clica!</button>
+    </section>
+
+    <section id="placar">
+      <h2>Placar</h2>
+      <p>Pontuação total: <span id="score">0</span></p>
+      <p>Mensagens enviadas: <span id="msg-count">0</span></p>
+    </section>
+
+    <section id="contacto">
+      <h2>Deixa uma mensagem</h2>
+      <form id="contact-form">
+        <label for="nome">Nome</label>
+        <input type="text" id="name">
+
+        <label for="email">Email</label>
+        <input type="text" id="email">
+
+        <label for="message">Mensagem</label>
+        <textarea id="message"></textarea>
+
+        <button class="btn">Enviar</button>
+        <button class="btn">Limpar</button>
+      </form>
+
+      <ul id="wall"></ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Arcade Zone - Guilherme Gomes</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
